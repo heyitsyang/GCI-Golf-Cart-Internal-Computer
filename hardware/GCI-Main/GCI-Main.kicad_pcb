@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Golf Cart Internal (GCI) Computer")
+		(title "GCI Main Board")
 		(rev "2.0")
 		(company "The Villages Hands-On Tech Club")
 	)
@@ -10400,7 +10400,7 @@
 			(uuid "5926dda1-37dd-4a51-a8f0-3814b5a2665f")
 		)
 		(embedded_fonts no)
-		(model "C:/Program Files/KiCad/8.0/share/kicad/3dmodels/Dans_3D/JS202011CQN.step"
+		(model "${KIPRJMOD}/3D/JS202011CQN.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11099,9 +11099,9 @@
 			(uuid "20ca96b6-6d1e-4830-bec2-b9aa5d8c54ed")
 		)
 		(embedded_fonts no)
-		(model "C:/Program Files/KiCad/8.0/share/kicad/3dmodels/Dans_3D/431256083726.step"
+		(model "${KIPRJMOD}/3D/431256058716.stp"
 			(offset
-				(xyz 0 -1.5 4)
+				(xyz 0 -1.25 4)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13206,7 +13206,7 @@
 			(uuid "9b9d583b-151e-4a83-ace8-245947fc9edf")
 		)
 		(embedded_fonts no)
-		(model "C:/Program Files/KiCad/8.0/share/kicad/3dmodels/Dans_3D/PCA9515BDGKR.step"
+		(model "${KIPRJMOD}/3D/PCA9515BDGKR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13937,7 +13937,7 @@
 			(uuid "c60b37cd-62e5-48c5-90cd-a8ab40d8c095")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Yang/Documents/Kicad/9.0/3dmodels/RJ connectors/Wurth 615006138521+(rev1).stp"
+		(model "${KICAD_USER_3DMODEL_DIR}/_RJ connectors/Wurth 615006138521+(rev1).stp"
 			(offset
 				(xyz -3.239999961 7.439999945 8.350000256)
 			)
@@ -13948,7 +13948,7 @@
 				(xyz -90 90 -180)
 			)
 		)
-		(model "C:/Program Files/KiCad/8.0/share/kicad/3dmodels/Dans_3D/615006138521+%28rev1%29.stp"
+		(model "${KICAD_USER_3DMODEL_DIR}/_RJ connectors/Wurth 615006138521+(rev1).stp"
 			(offset
 				(xyz -3 7.5 8)
 			)

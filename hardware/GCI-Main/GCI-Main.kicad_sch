@@ -5,7 +5,7 @@
 	(uuid "f9901cc4-501a-44c8-ba9c-9c68d1264e2b")
 	(paper "A4")
 	(title_block
-		(title "Golf Cart Internal (GCI) Computer")
+		(title "GCI Main Board")
 		(date "2026-01-03")
 		(rev "2.0")
 		(company "The Villages Hands-On Tech Club")

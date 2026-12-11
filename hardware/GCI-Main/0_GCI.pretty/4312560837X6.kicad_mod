@@ -263,8 +263,20 @@
 	)
 	(embedded_fonts no)
 	(model "C:/Program Files/KiCad/8.0/share/kicad/3dmodels/Dans_3D/431256083726.step"
+		(hide yes)
 		(offset
 			(xyz 0 -1.5 4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "${KIPRJMOD}/3D/STP_4312560587x6+%28rev1%29.stp"
+		(offset
+			(xyz 0 -1 4)
 		)
 		(scale
 			(xyz 1 1 1)
