@@ -4,3 +4,13 @@
 .vscode/launch.json
 .vscode/ipch
 .vscode/extensions.json
+
+# KiCad hardware: fab outputs stay local (attach gerbers to GitHub Releases); per-user and cache files
+hardware/*/fab/
+*-backups/
+.history/
+_autosave-*
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_prl
