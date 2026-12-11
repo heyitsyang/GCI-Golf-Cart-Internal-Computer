@@ -1,0 +1,320 @@
+(footprint "JS202011CQN"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "JS202011CQN DPDT Sub-Miniature Slide Switchwww.ck-components.com")
+	(property "Reference" "REF**"
+		(at 0.317963 -2.988825 0)
+		(layer "F.SilkS")
+		(uuid "1a6ccaab-cd2d-4b46-916f-f233733e8e58")
+		(effects
+			(font
+				(size 0.701015 0.701015)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "JS202011CQN"
+		(at 2.986845 3.368151 0)
+		(layer "F.Fab")
+		(uuid "f2594447-72e7-4c4a-8dc5-462b2b7c91d4")
+		(effects
+			(font
+				(size 0.70055 0.70055)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb031a53-7207-408d-ae46-e15e5acdfb4f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4201cf6a-6aa0-4608-9047-b481fcf641fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.5 1.65)
+		(end -4.5 -1.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b4bf8af-66fd-4a39-a2b1-8eefe0c1e960")
+	)
+	(fp_line
+		(start -4.445 -1.651)
+		(end -3.556 -1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45727928-7c7f-4cd6-8548-4a140d3076a5")
+	)
+	(fp_line
+		(start -4.445 1.651)
+		(end -3.556 1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70b9cbbe-b8da-409d-b841-3e50098f2fd0")
+	)
+	(fp_line
+		(start -1.905 -0.635)
+		(end -1.905 0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "47c2e1e0-b7fe-45e5-a670-0073889b84b8")
+	)
+	(fp_line
+		(start -1.905 0.635)
+		(end -1.27 0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4997a70d-0eb0-4979-b475-d192eff39e12")
+	)
+	(fp_line
+		(start -1.524 -1.651)
+		(end -1.016 -1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4f8f3541-2845-41f5-93e2-1bcfb25eb960")
+	)
+	(fp_line
+		(start -1.524 1.651)
+		(end -1.016 1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "39190d0d-a18b-49f3-93dd-59ccd31c4e5a")
+	)
+	(fp_line
+		(start -1.27 -0.635)
+		(end -1.905 -0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8f855c4-f20a-46fc-9eb8-9f9f61744b62")
+	)
+	(fp_line
+		(start -1.27 -0.635)
+		(end -1.27 0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6acf7ba6-77a6-4b4a-91c9-6cb7919d2cf8")
+	)
+	(fp_line
+		(start -1.27 0.635)
+		(end -0.9652 0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27b88cd3-fe5e-4395-93b1-2af6b2e9f43e")
+	)
+	(fp_line
+		(start -0.9652 -0.635)
+		(end -1.27 -0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2b92e037-b30b-40e3-8446-97ff323c25c3")
+	)
+	(fp_line
+		(start -0.9652 -0.635)
+		(end -0.9652 0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0ae07f86-f456-4846-8826-6f601cc3695d")
+	)
+	(fp_line
+		(start -0.9652 0.635)
+		(end -0.3302 0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9191d9c1-6799-48f8-8ab3-d2d54b806d18")
+	)
+	(fp_line
+		(start -0.3302 -0.635)
+		(end -0.9652 -0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "faec1202-220b-4df6-8143-8c81bdf0f655")
+	)
+	(fp_line
+		(start -0.3302 0.635)
+		(end -0.3302 -0.635)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85c65830-1dd3-4adc-b034-6d18daa28531")
+	)
+	(fp_line
+		(start 1.016 -1.651)
+		(end 1.524 -1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0ec53685-5987-4754-9b50-7a5ff81e5ec8")
+	)
+	(fp_line
+		(start 1.016 1.651)
+		(end 1.524 1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c064211a-0f75-49ce-a620-515564001cdf")
+	)
+	(fp_line
+		(start 4.445 -1.651)
+		(end 3.556 -1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ee752cd-045d-4068-ac26-8e6e25958e02")
+	)
+	(fp_line
+		(start 4.445 1.651)
+		(end 3.556 1.651)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9b05cc8e-5cbb-47b8-b361-65772c581521")
+	)
+	(fp_line
+		(start 4.5 -1.65)
+		(end 4.5 1.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af249da9-a75d-45cb-9392-b492733f483c")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 -1.65)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "1473c904-162b-42e7-99dc-d7af8edd9051")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -1.65)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "11fc1c95-ab72-4dd0-88f2-c38f6106a8d8")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 -1.65)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "82fff175-8ad0-4545-bd32-1e5dc6a04aab")
+	)
+	(pad "4" thru_hole circle
+		(at -2.5 1.65)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "2c9a34f8-bf0d-449d-9e3e-c32e5ee5c6a7")
+	)
+	(pad "5" thru_hole circle
+		(at 0 1.65)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "dffca123-24eb-4205-89fd-72c7410d6c3f")
+	)
+	(pad "6" thru_hole circle
+		(at 2.5 1.65)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "54bda94a-a5aa-446f-bdcc-3ee590996371")
+	)
+	(embedded_fonts no)
+	(model "C:/Program Files/KiCad/8.0/share/kicad/3dmodels/Dans_3D/JS202011CQN.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
