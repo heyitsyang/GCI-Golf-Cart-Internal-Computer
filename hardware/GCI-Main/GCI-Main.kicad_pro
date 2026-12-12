@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Golf Cart Internal 2_0.kicad_pro",
+    "filename": "GCI-Main.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -825,8 +825,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Golf Cart Internal 2_0.kicad_sch",
-        "name": "Golf Cart Internal 2_0",
+        "filename": "GCI-Main.kicad_sch",
+        "name": "GCI-Main",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
