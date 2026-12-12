@@ -14,3 +14,6 @@ _autosave-*
 ~*.lck
 fp-info-cache
 *.kicad_prl
+
+# Large 3D model (>100 MB, over GitHub limit; regenerate locally)
+hardware/GCI-Main/3D/4_relay_module.step
